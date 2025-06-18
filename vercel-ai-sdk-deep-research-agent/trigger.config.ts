@@ -1,7 +1,7 @@
 import { defineConfig } from "@trigger.dev/sdk";
 
 export default defineConfig({
-  project: "proj_evoftjmqvmvjeublxlqx",
+  project: "proj_zldqrlewiwizqkkfansw",
   runtime: "node",
   logLevel: "log",
   maxDuration: 10000,
