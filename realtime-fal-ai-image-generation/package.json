@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.651.0",
+    "@aws-sdk/client-s3": "^3.997.0",
     "@fal-ai/serverless-client": "^0.15.0",
     "@trigger.dev/react-hooks": "3.1.2",
     "@trigger.dev/sdk": "3.1.2",
