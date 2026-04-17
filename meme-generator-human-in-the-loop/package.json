@@ -14,7 +14,7 @@
     "@trigger.dev/react-hooks": "4.0.0-v4-beta.1",
     "@trigger.dev/sdk": "4.0.0-v4-beta.1",
     "ai": "^4.3.4",
-    "next": "15.3.0",
+    "next": "15.5.15",
     "openai": "^4.93.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
